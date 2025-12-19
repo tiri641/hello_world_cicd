@@ -1,0 +1,18 @@
+# ワークフローファイル → GitHub Actionsの動作を定義する
+name: "Hello World"
+
+# 何をきっかけにこのワークフローを実行するかを定義する
+on: [push]
+
+jobs:
+  sample: 
+
+    # jobの名前
+    name: Hello World jobs
+
+    # 実行環境
+    runs-on: ubuntu latest
+
+    # 実行する内容
+    steps:
+      - run: echo "Hello World"
